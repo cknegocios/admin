@@ -28,7 +28,7 @@ export function ConviteForm() {
   const [copiado, setCopiado] = useState(false);
 
   const baseCliente =
-    process.env.NEXT_PUBLIC_CLIENTE_URL ?? "https://app.playck.com.br";
+    process.env.NEXT_PUBLIC_CLIENTE_URL ?? "https://usuario.playck.com.br";
   const link = convite ? `${baseCliente}/convite/${convite.token}` : "";
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {

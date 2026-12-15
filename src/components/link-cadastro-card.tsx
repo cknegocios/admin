@@ -10,7 +10,7 @@ import {
 } from "@/lib/api-client";
 
 const CLIENTE_URL =
-  process.env.NEXT_PUBLIC_CLIENTE_URL ?? "https://app.playck.com.br";
+  process.env.NEXT_PUBLIC_CLIENTE_URL ?? "https://usuario.playck.com.br";
 
 /**
  * DEF-003 — o link de auto-cadastro, onde o gestor consegue achá-lo.
